@@ -7,6 +7,7 @@ import org.springframework.http.ResponseEntity;
 import org.springframework.web.bind.annotation.*;
 import java.util.List;
 
+@CrossOrigin(origins = "*") // <--- ADD THIS LINE HERE
 @RestController
 @RequestMapping("/api/attendance")
 public class AttendanceController {
